@@ -1,0 +1,27 @@
+# Welcome to the BW_WebsiteApplication wiki!
+
+We will use this to document the main objectives and aims of reworking the website and associated tools. 
+
+## The Website fulfills the following functions
+
+1. A repository for information about the running/administration of the community.
+2. Tool for managing recruits as they onboard into the community.
+3. Mission creation tracking.
+4. First impression for many in terms of the front page and promotional material.
+
+### Other functions that it might also fulfill with the fullness of time. 
+
+* AAR Program integration
+* Stat tracking from server
+
+## Aims
+
+The main aim of this project is to simplify and streamline the website as it currently exists. Right now there is the general feeling that the forum "is dead". Should be something that is appealing to a newer generation of Arma players as we more towards A4. 
+
+## Objectives
+
+* Easy to maintain in the case that the principle dev no longer being able to support. 
+* Extensible to suit the needs of the community going forward
+* Minimize duplication of process through out all aspects of running and managing the community. 
+
+## Scope
