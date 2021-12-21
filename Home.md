@@ -25,3 +25,5 @@ The main aim of this project is to simplify and streamline the website as it cur
 * Minimize duplication of process through out all aspects of running and managing the community. 
 
 ## Scope
+
+Initially the scope will be to implement a forum 2.0. An 80% solution is better than nothing, and we need to make sure that we have the ability to continue develop into the other aims further down the road. So integrations with a new Mission DB and discord etc will wait for further down the road. 
