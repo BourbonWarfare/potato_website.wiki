@@ -14,3 +14,5 @@ What we need
 
 The Project Board will be used to track tasks and ongoing work. 
 This is a simple Kanban board.
+
+[Project](https://github.com/orgs/BourbonWarfare/projects/1)
