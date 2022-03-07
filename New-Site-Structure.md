@@ -45,3 +45,13 @@ Need to decide on the structure and content that comes across from the current f
    * BW Archive
        * REDFOR Archive
            * REDFOR Archive
+
+## New Structure (Suggested)
+
+1. The old structure should be archived as is. With required posts/threads moved to the new structure. 
+    - Personally believe that the old archive should remain in phpbb and just be a sub domain to the main website. But having stuff moved to the new forum would make promoting the posts to the new structure easier. 
+
+* ARMA 
+
+
+
