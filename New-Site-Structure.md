@@ -51,7 +51,7 @@ Need to decide on the structure and content that comes across from the current f
 1. The old structure should be archived as is. With required posts/threads moved to the new structure. 
     - Personally believe that the old archive should remain in phpbb and just be a sub domain to the main website. But having stuff moved to the new forum would make promoting the posts to the new structure easier. 
 2. This is not inclusive of forum perms as those also need to be figured out based on what woflmao has in place. Unsure how that works at this time. 
-3. I think that a BW bug report/request page/subdomain should be set up. Something along the lines of - [TruDesk](https://github.com/polonel/trudesk)
+3. I think that a BW bug report/request page/subdomain should be set up. Something along the lines of - [TruDesk](https://github.com/polonel/trudesk) and others [examples here](https://github.com/awesome-selfhosted/awesome-selfhosted#ticketing) or someway of posting straight to a board like trello/github projects.
 
 * Welcome
     * News and Announcements -- Discord integration to only have to post in one place. 
@@ -62,5 +62,5 @@ Need to decide on the structure and content that comes across from the current f
     * Mission Making
         * MISSION DB/TESTING -- Eventually to include the mission DB as a static page/sub domain integration
         * MM/MT Guide (Static page similar to recruit handbook)
-    * After Action Reports -- this should basically be a 1 for 1 of what is already there, but would like to build tools into mission DB that handles the creation and posting of a session plan to where it needs to go. 
+    * After Action Reports -- this should basically be a 1 for 1 of what is already there, but would like to build tools into mission DB that handles the creation and posting of a session plan to where it needs to go. Would love for this to also pull media automatically from streams/youtube. 
     * 
