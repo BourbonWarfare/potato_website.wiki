@@ -56,11 +56,26 @@ Need to decide on the structure and content that comes across from the current f
 * Welcome
     * News and Announcements -- Discord integration to only have to post in one place. 
     * About BW -- General information for those new to the forum, should include rules and helps and hints. 
-    * RECRUIT HANDBOOK (This is to be a static page and not a forum post/thread)
 * ArmA
     * General -- Should have pinned posts for things like troubleshooting etc. 
     * Mission Making
         * MISSION DB/TESTING -- Eventually to include the mission DB as a static page/sub domain integration
-        * MM/MT Guide (Static page similar to recruit handbook)
     * After Action Reports -- this should basically be a 1 for 1 of what is already there, but would like to build tools into mission DB that handles the creation and posting of a session plan to where it needs to go. Would love for this to also pull media automatically from streams/youtube. 
-    * 
+* Members Lounge
+    * Leadership and Pilot Program
+    * Recruit Review
+    * Mod Discussion
+         * Accepted Mods
+         * Rejected Mods
+* Staff Forum
+    * Staff Archive
+        * Case File Archive
+        * Denied Recruit Applications
+        * Accepted Recruit Applications
+        * General Archive
+
+Static Pages
+*RECRUIT HANDBOOK (This is to be a static page and not a forum post/thread)
+*Leadership Documentation
+*Mission documentation
+*orientation / drinking buddy documentation
