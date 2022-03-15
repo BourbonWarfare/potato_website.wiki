@@ -75,7 +75,7 @@ Need to decide on the structure and content that comes across from the current f
         * General Archive
 
 Static Pages
-    * RECRUIT HANDBOOK (This is to be a static page and not a forum post/thread)
-    * Leadership Documentation
-    * Mission documentation
-    * orientation / drinking buddy documentation
+* RECRUIT HANDBOOK (This is to be a static page and not a forum post/thread)
+* Leadership Documentation
+* Mission documentation
+* orientation / drinking buddy documentation
