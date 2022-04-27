@@ -58,8 +58,6 @@ Need to decide on the structure and content that comes across from the current f
     * About BW -- General information for those new to the forum, should include rules and helps and hints. 
 * ArmA
     * General -- Should have pinned posts for things like troubleshooting etc. 
-    * Mission Making
-        * MISSION DB/TESTING -- Eventually to include the mission DB as a static page/sub domain integration
     * After Action Reports -- this should basically be a 1 for 1 of what is already there, but would like to build tools into mission DB that handles the creation and posting of a session plan to where it needs to go. Would love for this to also pull media automatically from streams/youtube. 
 * Members Lounge
     * Leadership and Pilot Program
@@ -67,6 +65,8 @@ Need to decide on the structure and content that comes across from the current f
     * Mod Discussion
          * Accepted Mods
          * Rejected Mods
+* Mission Making
+    * MISSION DB/TESTING -- Eventually to include the mission DB as a static page/sub domain integration
 * Staff Forum
     * Staff Archive
         * Case File Archive
