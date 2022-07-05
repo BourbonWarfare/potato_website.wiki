@@ -79,3 +79,6 @@ Static Pages
 * Leadership Documentation
 * Mission documentation
 * orientation / drinking buddy documentation
+* Pilot documentation
+* New Members Guide
+* Medical Guide
